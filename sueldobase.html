@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        const porcentaje = 0.10;
+        let sueldoBase = parseInt(prompt("Ingresar sueldo base"))
+        let venta1 = parseInt(prompt("ingrese venta 1"))
+        let venta2 = parseInt(prompt("ingrese venta 2"))
+        let venta3 = parseInt(prompt("ingrese venta 3"))
+
+        let totalVenta = venta1 + venta2 + venta3
+        let comision = totalVenta * porcentaje
+        let totalPagar = sueldoBase+comision
+
+
+        alert ( "la comision sera de " +  comision  + "el total sera de " + totalPagar)
+
+    </script>
+
+</body>
+
+</html>
